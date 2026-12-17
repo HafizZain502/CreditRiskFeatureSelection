@@ -43,6 +43,7 @@ def _style(c: dict) -> None:
     plt.rcParams.update(
         {
             "svg.fonttype": "path",
+            "svg.hashsalt": "portfolio-charts",  # stable element ids, so re-renders do not churn diffs
             "font.family": "DejaVu Sans",
             "font.size": 13,
             "axes.titlesize": 14,
